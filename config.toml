@@ -1,0 +1,34 @@
+
+baseURL = "/"
+title = "Hughy's Site"
+defaultContentLanguage = "zh"
+enableRobotsTXT = true
+paginate = 9
+
+[params]
+  author = "Hughy"
+  description = "照片 × 文字 — 记录与分享"
+  ogImage = "/images/og-cover.jpg"
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[menu]
+  [[menu.main]]
+    name = "摄影 Photography"
+    url = "/photography/"
+    weight = 10
+  [[menu.main]]
+    name = "文章 Posts"
+    url = "/posts/"
+    weight = 20
+
+[languages]
+  [languages.zh]
+    weight = 1
+    languageName = "中文"
+    title = "Hughy 的小站"
+  [languages.en]
+    weight = 2
+    languageName = "EN"
+    title = "Hughy's Place"
